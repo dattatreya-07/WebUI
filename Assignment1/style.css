@@ -1,0 +1,633 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    line-height: 1.6;
+
+    background: #f4f7f9;
+
+    color: rgb(30, 46, 40);
+}
+
+
+main {
+    min-height: 80vh;
+}
+
+
+footer {
+    text-align: center;
+
+    padding: 25px;
+
+    margin-top: 40px;
+
+    background: rgb(32, 159, 106);
+
+    color: white;
+}
+
+
+.site-header {
+
+    background: rgb(32, 159, 106);
+
+    color: white;
+
+    padding: 20px 7%;
+
+    position: relative;
+}
+
+
+.site-header h1 {
+
+    display: inline-block;
+
+    /* Text Shadow */
+
+    text-shadow:
+        2px 2px 4px #111;
+}
+
+nav {
+    float: right;
+}
+
+
+.main-menu {
+
+    list-style: none;
+}
+
+
+.main-menu > li {
+
+    display: inline-block;
+
+    position: relative;
+}
+
+
+.main-menu a {
+
+    color: white;
+
+    text-decoration: none;
+
+    display: block;
+
+    padding: 10px 15px;
+}
+
+
+.main-menu a:hover {
+
+    background: #20639b;
+
+    border-radius: 6px;
+}
+
+
+.dropdown-menu {
+
+    display: none;
+
+    position: absolute;
+
+    background: white;
+
+    min-width: 180px;
+
+    list-style: none;
+
+    top: 100%;
+
+    left: 0;
+
+    /* Box Shadow */
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.2);
+
+    /* Rounded Corners */
+
+    border-radius: 8px;
+
+    z-index: 100;
+}
+
+
+.dropdown-menu a {
+
+    color: rgb(58, 156, 122);
+}
+
+
+.dropdown-menu a:hover {
+
+    color: white;
+}
+
+
+.dropdown:hover .dropdown-menu {
+
+    display: block;
+}
+
+.hero {
+
+    min-height: 450px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 50px 20px;
+
+    background:
+        linear-gradient(
+            to bottom right,
+            rgb(32, 159, 106),
+            rgb(23, 63, 95)
+            
+        );
+
+    color: white;
+}
+
+
+.hero h2 {
+
+    font-size:
+        clamp(2rem, 5vw, 4rem);
+
+    /* Text Shadow */
+
+    text-shadow:
+        3px 3px 6px
+        rgba(0, 0, 0, 0.4);
+
+    margin-bottom: 15px;
+}
+
+
+.hero p {
+
+    max-width: 650px;
+
+    margin: auto;
+
+    font-size: 1.15rem;
+}
+
+.button,
+button {
+
+    display: inline-block;
+
+    margin-top: 20px;
+
+    padding: 12px 25px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #f6c85f;
+
+    color: #172b3a;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    text-decoration: none;
+
+    /* Box Shadow */
+
+    box-shadow:
+        0 4px 10px
+        rgba(0, 0, 0, 0.15);
+
+    transition:
+        transform 0.2s ease;
+}
+
+
+.button:hover,
+button:hover {
+
+    transform:
+        translateY(-3px);
+}
+
+.content-section {
+
+    max-width: 1000px;
+
+    margin: 50px auto;
+
+    padding: 0 25px;
+}
+
+
+.section-title {
+
+    text-align: center;
+
+    margin-bottom: 25px;
+
+    color: #173f5f;
+}
+
+.learning-list,
+.roadmap,
+.resource-list {
+
+    max-width: 700px;
+
+    margin: auto;
+
+    padding-left: 30px;
+}
+
+
+.learning-list li,
+.roadmap li,
+.resource-list li {
+
+    padding: 8px;
+}
+
+
+.definition-list {
+
+    max-width: 700px;
+
+    margin: auto;
+}
+
+
+.definition-list dt {
+
+    font-weight: bold;
+
+    color: #20639b;
+
+    margin-top: 15px;
+}
+
+
+.definition-list dd {
+
+    margin-left: 20px;
+}
+
+.course-card {
+
+    max-width: 900px;
+
+    margin: 30px auto;
+
+    padding: 30px;
+
+    background: white;
+
+    /* Box Model */
+
+    border:
+        1px solid #dce3e8;
+    border-radius: 12px;
+
+    box-shadow:
+        0 5px 15px
+        rgba(0, 0, 0, 0.08);
+}
+
+
+.course-card h2 {
+
+    color: #20639b;
+
+    margin-bottom: 10px;
+}
+.table-container {
+
+    overflow-x: auto;
+}
+
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background: white;
+
+    box-shadow:
+        0 4px 12px
+        rgba(0, 0, 0, 0.08);
+}
+
+
+caption {
+
+    padding: 10px;
+
+    font-weight: bold;
+}
+
+
+th,
+td {
+
+    padding: 15px;
+
+    border:
+        1px solid #dce3e8;
+
+    text-align: left;
+}
+
+
+th {
+
+    background: #173f5f;
+
+    color: white;
+}
+
+
+tr:nth-child(even) {
+
+    background: #f0f5f8;
+}
+
+.form-section {
+
+    max-width: 750px;
+
+    margin: 50px auto;
+
+    padding: 35px;
+
+    background: white;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 6px 20px
+        rgba(0, 0, 0, 0.1);
+}
+
+
+form {
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+label,
+legend {
+
+    font-weight: bold;
+
+    margin-top: 15px;
+
+    margin-bottom: 5px;
+}
+
+
+input,
+select,
+textarea {
+
+    width: 100%;
+
+    padding: 12px;
+
+    border:
+        1px solid #b9c5cc;
+
+    border-radius: 6px;
+
+    font: inherit;
+}
+
+
+input:focus,
+select:focus,
+textarea:focus {
+
+    outline:
+        2px solid #20639b;
+}
+
+
+fieldset {
+
+    border:
+        1px solid #dce3e8;
+
+    padding: 15px;
+
+    margin-top: 15px;
+
+    border-radius: 8px;
+}
+
+
+fieldset label {
+
+    display: block;
+
+    font-weight: normal;
+}
+
+
+.checkbox-label {
+
+    font-weight: normal;
+}
+
+
+.checkbox-label input {
+
+    width: auto;
+}
+
+
+.secondary-button {
+
+    background: #dce3e8;
+}
+
+
+.box-model-demo {
+
+    width: 80%;
+
+    max-width: 500px;
+
+    margin: 30px auto;
+
+    padding: 25px;
+
+    border:
+        5px solid #20639b;
+
+    background: white;
+}
+
+
+.text-flow {
+
+    max-width: 800px;
+
+    margin: 30px auto;
+}
+
+
+.text-flow img {
+
+    float: left;
+
+    width: 150px;
+
+    height: 150px;
+
+    margin:
+        0 20px 10px 0;
+}
+
+.position-demo {
+
+    position: relative;
+
+    min-height: 150px;
+
+    padding: 20px;
+}
+
+
+.positioned-element {
+
+    position: absolute;
+
+    right: 20px;
+
+    top: 20px;
+
+}
+
+
+.responsive-box {
+
+    width: 80%;
+
+    max-width: 700px;
+
+    min-height: 100px;
+
+    margin: 20px auto;
+
+    padding: 20px;
+
+    background: #e9f2f7;
+
+    border-radius: 8px;
+}
+
+
+@media screen and (max-width: 768px) {
+
+    .site-header {
+
+        text-align: center;
+    }
+
+
+    nav {
+
+        float: none;
+
+        margin-top: 15px;
+    }
+
+
+    .main-menu > li {
+
+        display: block;
+    }
+
+
+    .hero {
+
+        min-height: 350px;
+    }
+
+
+    .course-card {
+
+        margin: 20px;
+    }
+
+}
+@media screen and (max-width: 480px) {
+    body {
+        font-size: 15px;
+    }
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    .content-section {
+
+        padding: 0 15px;
+    }
+    .form-section {
+        margin: 20px 10px;
+        padding: 20px;
+    }
+    th,
+    td {
+        padding: 10px;
+    }
+}
+@media print {
+    nav,
+    .button,
+    button {
+        display: none;
+    }
+    body {
+        background: white;
+        color: black;
+    }
+    .course-card,
+    .form-section {
+        box-shadow: none;
+        border:
+            1px solid black;
+    }
+}
