@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Grid Layout</title>
+    <style>
+        #spi p:hover{
+            color:white;
+            font-size:20px;
+
+        }
+     body {
+            margin: 0;
+            padding: 20px;
+            background-color: white;
+            font-family: Arial, sans-serif;
+        }
+
+
+        .container2 {
+            display: grid;
+
+            grid-auto-rows: 200px;
+            grid-auto-columns: 200px;
+            grid-template-areas: "b-1 b-2 b-2 b-3 b-10"
+                                "b-1 b-2 b-2 b-4 b-10"
+                                "b-1 b-5 b-6 b-6 b-10"
+                                "b-7 b-7 b-8 b-9 b-10";
+
+            height: fit-content;
+            width: fit-content;
+
+            gap: 1em;
+
+            border-radius: 20px;
+
+            box-sizing: border-box;
+        }
+
+
+        .container2 div {
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+
+            border: 10px solid black;
+            border-radius: 10px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            overflow: hidden;
+            transition: 0.4s ease;
+        }
+        .container2 .spider-peter {
+            background-image: url("Andrew.jpeg");
+        }
+
+        .container2 .spider-gwen {
+            background-image: url("gwen.jpg");
+        }
+
+        .container2 .spider-miles {
+            background-image: url("miles.png");
+        }
+
+        .container2 .spider-noir {
+            background-image: url("noir.jpg");
+        }
+
+        .container2 .spider-ny {
+            background-image: url("ny.jpg");
+        }
+
+        .container2 .spider-2099 {
+            background-image: url("spiderman2099.jpg");
+        }
+
+        .container2 .spider-spidy {
+            background-image: url("spidy.jpg");
+        }
+
+        .container2 .spider-trio {
+            background-image: url("trio.jpg");
+        }
+
+        .container2 .spider-venom {
+            background-image: url("venom.jpeg");
+        }
+        .container2 .spider-peter:hover{
+            background-color:black;
+        }
+
+        .container2 .spider-gwen :hover{
+            background-color: black;
+        }
+
+        .container2 .spider-miles:hover {
+            background-color: black;
+        }
+
+        .container2 .spider-noir:hover{
+            background-color: black;
+        }
+
+        .container2 .spider-ny:hover {
+            background-color: black;
+        }
+
+        .container2 .spider-2099    :hover {
+            background-color: black;
+        }
+
+        .container2 .spider-spidy:hover {
+            background-color: black;
+        }
+
+        .container2 .spider-trio:hover {
+            background-color: black;
+        }
+
+        .container2 .spider-venom:hover {
+            background-color: black;
+        }
+        #box10:hover{
+            background:none;
+        }
+        .container2 .spider-tile:hover p {
+            opacity: 1;
+        }
+
+
+        .container2 p {
+            color: rgb(3, 250, 230);
+            font-size: 20px;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px black;
+            text-align: center;
+            opacity: 0;
+            transition: 0.3s ease;
+        }
+        .spider-description {
+            width: min(1000px, 90%);
+            margin: 45px auto;
+
+            padding: 30px 40px;
+
+            color: #f5f5f5;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(8, 8, 20, 0.94),
+                    rgba(20, 20, 45, 0.90)
+                );
+
+            border-left: 7px solid rgb(0, 255, 220);
+            border-right: 2px solid rgba(0, 255, 220, 0.35);
+
+            border-radius: 18px;
+
+            box-shadow:
+                0 12px 35px rgba(0, 0, 0, 0.5),
+                inset 0 0 20px rgba(0, 255, 220, 0.06);
+
+            backdrop-filter: blur(6px);
+
+            line-height: 1.8;
+            font-size: 17px;
+
+            text-align: justify;
+
+            position: relative;
+            overflow: hidden;
+        }
+
+        .spider-description::before {
+            content: "SPIDER-MAN";
+            display: block;
+
+            margin-bottom: 12px;
+
+            color: rgb(0, 255, 220);
+
+            font-size: 26px;
+            font-weight: bold;
+
+            letter-spacing: 4px;
+
+            text-align: center;
+
+            text-shadow:
+                0 0 8px rgba(0, 255, 220, 0.7);
+        }
+
+        .spider-description::after {
+            content: "";
+            position: absolute;
+
+            width: 120px;
+            height: 2px;
+
+            left: 50%;
+            bottom: 14px;
+
+            transform: translateX(-50%);
+
+            background: rgb(0, 255, 220);
+
+            box-shadow:
+                0 0 10px rgb(0, 255, 220);
+        }
+        .container1 .spider-tile p {
+            opacity: 1;
+        }
+
+        .container1 .spider-tile:hover p {
+            opacity: 0;
+        }
+
+        .container1 .spider-tile:hover {
+            transform: scale(1.05);
+
+            box-shadow:
+                0 10px 30px rgba(0, 0, 0, 0.7);
+        }
+
+        .container1 .spider-peter:hover {
+            background-image: url("Andrew.jpeg");
+        }
+
+        .container1 .spider-gwen:hover {
+            background-image: url("gwen.jpg");
+        }
+
+        .container1 .spider-miles:hover {
+            background-image: url("miles.png");
+        }
+
+        .container1 .spider-noir:hover {
+            background-image: url("noir.jpg");
+        }
+
+        .container1 .spider-ny:hover {
+            background-image: url("ny.jpg");
+        }
+
+        .container1 .spider-2099:hover {
+            background-image: url("spiderman2099.jpg");
+        }
+
+        .container1 .spider-spidy:hover {
+            background-image: url("spidy.jpg");
+        }
+
+        .container1 .spider-trio:hover {
+            background-image: url("trio.jpg");
+        }
+
+        .container1 .spider-venom:hover {
+            background-image: url("venom.jpeg");
+        }
+
+
+
+        .container1 {
+            display: grid;
+
+            gap: 1em;
+
+            margin-top: 30px;
+            border-radius: 10px;
+
+            grid-template-columns:
+                1fr
+                1fr
+                1fr
+                1fr;
+
+            grid-template-rows:
+                1fr
+                1fr
+                1fr
+                1fr;
+
+            grid-template-areas:
+                "box-1 box-2 box-2 box-3"
+                "box-1 box-4 box-5 box-7"
+                "box-1 box-6 box-6 box-7"
+                "box-8 box-8 box-9 box-7";
+
+            min-height: 800px;
+
+            box-sizing: border-box;
+        }
+
+
+
+        .container1 div {
+            background-color: rgb(10, 10, 29);
+
+            min-height: 150px;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+        }
+        .container2 p {
+    color: rgb(3, 250, 230);
+    font-size: 20px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px black;
+    text-align: center;
+
+    opacity: 0;
+    transition: 0.3s ease;
+}
+
+/* Normal container2 boxes */
+.container2 .spider-tile:hover p {
+    opacity: 1;
+}
+
+/* Box10 is always visible */
+#box10 p {
+    opacity: 1 ;
+    visibility: visible;
+    display: block ;
+
+    color: black;
+    font-size: 30px;
+}
+
+    .container2 #box10 p:hover {
+        color: red;
+        font-size: 100px;
+    }
+    .container2 #box10 p {
+        color: cyan;
+    }
+
+
+
+        .container1 p {
+            color: aqua;
+
+            font-size: 20px;
+
+            font-weight: bold;
+
+            text-shadow:
+                2px 2px 4px black;
+        }
+        .container2 div:hover{
+            color:rgb(0, 255, 157);
+            background-image:none;
+            background-color:black;
+            transition: 0.4s;
+            transform:scale(1.04);
+        }
+
+
+        .container1 div:hover {
+            background-image: url(spidy.jpg);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            transform: scale(1.05);
+            transition: 0.5s;
+        }
+
+        .container1 div:hover p {
+            color: rgb(0, 255, 157);
+        }
+        .container1 div p:hover{
+            color:rgb(244, 0, 0);
+        }
+
+        @media (max-width: 700px) {
+
+            body {
+                padding: 10px;
+            }
+
+            .container2 {
+                height: 600px;
+
+                grid-template-columns:
+                    1fr
+                    1fr
+                    1fr;
+
+                grid-template-rows:
+                    2fr
+                    2fr
+                    1fr;
+            }
+
+            .container1 {
+                grid-template-columns:
+                    1fr
+                    1fr;
+
+                grid-template-rows:
+                    auto
+                    auto
+                    auto
+                    auto
+                    auto;
+
+                grid-template-areas:
+                    "box-1 box-2"
+                    "box-1 box-3"
+                    "box-4 box-5"
+                    "box-6 box-7"
+                    "box-8 box-9";
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <video class="video-background" autoplay loop muted playsinline>
+        <source src="spider.mp4" type="video/mp4">
+    </video>
+    <div class="video-overlay"></div>
+
+    <center>
+        <h1 class="main-title" style="color:rgba(245, 245, 245, 0.785)">Spider Man Brand New Grid</h1>
+    </center>
+    <div class="infi">
+         <div class="g">
+        <div class="i">
+            <a href="https://marvel.com" target="_blank">Peter Parker</a>
+        </div>
+        <div class="i">
+            <a href="https://fandom.com" target="_blank">Ben Reilly</a>
+        </div>
+        <div class="i">
+            <a href="https://fandom.com" target="_blank">Miles Morales</a>
+        </div>
+        <div class="i">
+            <a href="https://fandom.com" target="_blank">Otto Octavius</a>
+        </div>
+        <div class="i">
+            <a href="http://marvunapp.com" target="_blank">Cosmic Spider-Man</a>
+        </div>
+        <div class="i">
+            <a href="https://fandom.com" target="_blank">Man-Spider</a>
+        </div>
+    </div>
+         <div aria-hidden class="g">
+        <div class="i">
+            <a href="https://marvel.com" target="_blank">Peter Parker</a>
+        </div>
+        <div class="i">
+            <a href="https://fandom.com" target="_blank">Ben Reilly</a>
+        </div>
+        <div class="i">
+            <a href="https://fandom.com" target="_blank">Miles Morales</a>
+        </div>
+        <div class="i">
+            <a href="https://fandom.com" target="_blank">Otto Octavius</a>
+        </div>
+        <div class="i">
+            <a href="http://marvunapp.com" target="_blank">Cosmic Spider-Man</a>
+        </div>
+        <div class="i">
+            <a href="https://fandom.com" target="_blank">Man-Spider</a>
+        </div>
+    </div>
+    </div>
+    <style>
+
+
+.video-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100vw;
+    height: 100vh;
+
+    object-fit: cover;
+
+    z-index: -2;
+
+    pointer-events: none;
+}
+
+/* Dark layer above video */
+.video-overlay {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.45);
+
+    z-index: -1;
+
+    pointer-events: none;
+}
+
+/* Page itself becomes transparent */
+body {
+    margin: 0;
+    padding: 20px;
+
+    min-height: 100vh;
+
+    font-family: Arial, sans-serif;
+
+    background: transparent;
+}
+        a{
+            color:white;
+            font-size:30px;
+            text-decoration:none;
+           
+        }
+        a:hover{
+            color:rgb(78, 239, 209);
+            font-size:35px;
+        }
+        .infi {
+            width: 100%;
+            height: 100px;
+            overflow-x: auto;
+            display: flex;
+            border: 5px solid black;
+            margin-bottom:50px;
+        }
+
+        .g {
+            display: flex;
+            justify-content: center;
+            animation: scroll 20s infinite linear;
+        }
+
+        .i {
+            background-color: rgb(49, 49, 99);
+            color: white;
+            flex: 0 0 5em;
+            font-size: 3rem;
+        }
+        .infi::-webkit-scrollbar{
+            display:none;
+        }
+
+        @keyframes scroll {
+            from {
+                translate: 0;
+            }
+
+            to {
+                translate: -100%;
+            }
+        }
+    </style>
+    <p class="spider-description">
+        The Spider-Man universe is built around different heroes, identities and
+        alternate versions connected by a common idea: responsibility. Peter Parker
+        represents the classic Spider-Man legacy, while Miles Morales creates his own
+        path as a younger hero with unique abilities. Gwen Stacy shows another
+        interpretation of the Spider identity, and Spider-Man Noir brings a darker
+        crime-inspired style. Spider-Man 2099 takes the character into a futuristic
+        world through Miguel O'Hara, while the Spider-Man trio represents the idea
+        that many different heroes can carry the same heroic legacy. Venom provides
+        another perspective through the relationship between a human host and a
+        powerful symbiote. Together, these characters show that being Spider-Man is
+        not only about powers, web-swinging or fighting villains; it is also about
+        courage, sacrifice, protecting others and choosing to do what is right.
+    </p>
+
+    <div class="container2">
+
+        <div class="b1 spider-tile spider-peter" style="grid-area: b-1;">
+            <p>Peter Parker / Andrew Garfield</p>
+        </div>
+
+        <div class="b1 spider-tile spider-gwen" style="grid-area: b-2;">
+            <p>Gwen Stacy</p>
+        </div>
+
+        <div class="b1 spider-tile spider-miles" style="grid-area: b-3;">
+            <p>Miles Morales</p>
+        </div>
+
+        <div class="b1 spider-tile spider-noir" style="grid-area: b-4;">
+            <p>Spider-Man Noir</p>
+        </div>
+
+        <div class="b1 spider-tile spider-ny" style="grid-area: b-5;">
+            <p>Spider-Man / New York</p>
+        </div>
+
+        <div class="b1 spider-tile spider-2099" style="grid-area: b-6;">
+            <p>Spider-Man 2099</p>
+        </div>
+
+        <div class="b1 spider-tile spider-spidy" style="grid-area: b-7;">
+            <p>Spider-Man</p>
+        </div>
+
+        <div class="b1 spider-tile spider-trio" style="grid-area: b-8;">
+            <p>Spider-Man Trio</p>
+        </div>
+
+        <div class="b1 spider-tile spider-venom" style="grid-area: b-9;">
+            <p>Venom</p>
+        </div>
+
+        <div class="b1" id="box10" style="grid-area: b-10; width:800px ; margin-left:100px; background-image:none; border:none; font-size:30px; text-align:center; padding:20px;">
+            <p>𝖂𝖎𝖙𝖍 𝖌𝖗𝖊𝖆𝖙 𝖕𝖔𝖜𝖊𝖗 𝖈𝖔𝖒𝖊𝖘 𝖌𝖗𝖊𝖆𝖙 𝖗𝖊𝖘𝖕𝖔𝖓𝖘𝖎𝖇𝖎𝖑𝖎𝖙𝖞.</p>
+            <br>
+            <p>𝕹𝖔 𝖒𝖆𝖙𝖙𝖊𝖗 𝖍𝖔𝖜 𝖍𝖆𝖗𝖉 𝕴 𝖙𝖗𝖞, 𝖕𝖊𝖔𝖕𝖑𝖊 𝖉𝖎𝖊</p>
+            <br>
+            <p>𝖂𝖊 𝖆𝖗𝖊 𝖜𝖍𝖔 𝖜𝖊 𝖈𝖍𝖔𝖔𝖘𝖊 𝖙𝖔 𝖇𝖊</p>
+            <br>
+        </div>
+
+    </div>
+    <div class="spi" id="spi">
+    <p>
+Peter Parker is the original and most iconic Spider-Man. After being bitten by a
+radioactive spider, Peter gains enhanced strength, agility, reflexes, wall-crawling
+abilities and Spider-Sense. He also develops web-shooters that allow him to swing
+between buildings and capture criminals. Peter is highly intelligent and uses
+science to create his own technology. His character is strongly defined by the
+lesson that great power comes with great responsibility. Even when he faces
+personal loss, difficult relationships and dangerous villains, Peter continues to
+protect innocent people and put others before himself.
+</p>
+
+<p>
+Miles Morales is a younger Spider-Man who becomes one of the most important
+members of the Spider-Verse. Miles receives his powers after being bitten by a
+genetically enhanced spider. Along with abilities similar to Peter Parker's, Miles
+can use camouflage to become nearly invisible and can generate a powerful
+bio-electric attack known as Venom Blast. Miles initially struggles with the
+responsibility of becoming a hero, but gradually develops confidence and creates
+his own identity as Spider-Man. His story focuses on courage, family, friendship,
+identity and learning that he does not have to become exactly like another hero.
+</p>
+
+<p>
+Gwen Stacy, also known as Spider-Gwen or Ghost-Spider in her heroic identity,
+comes from an alternate universe where she becomes the person bitten by a
+radioactive spider. Gwen possesses enhanced strength, agility, reflexes,
+wall-crawling and Spider-Sense. She is also an experienced drummer and a highly
+capable fighter. Her story explores friendship, responsibility, identity and the
+consequences of making difficult choices. Unlike Peter Parker's traditional story,
+Gwen's universe gives her the opportunity to become Spider-Man's equivalent while
+developing her own personality, relationships and heroic path.
+</p>
+
+<p>
+Spider-Man Noir is a darker alternate version of Spider-Man who operates in a
+crime-filled and dangerous world. His character is strongly influenced by noir
+detective stories, giving him a serious personality and a much darker appearance.
+Spider-Man Noir relies on stealth, investigation, physical strength, agility and
+his spider abilities to fight criminals. Instead of operating in the bright,
+modern superhero environment commonly associated with Spider-Man, Noir works
+through shadows and dangerous streets. His version shows how the Spider-Man
+concept can be adapted into a mystery and crime-based setting.
+</p>
+
+<p>
+Spider-Man 2099 is the futuristic Spider-Man identity of Miguel O'Hara. He lives
+in a technologically advanced future and possesses abilities that are different
+from the traditional Peter Parker version. Miguel has enhanced strength,
+agility, reflexes, sharp claws and other biological adaptations. His suit and
+technology further improve his abilities. Spider-Man 2099 combines superhero
+action with futuristic technology, corporate conflicts and social problems.
+Miguel's character demonstrates that the Spider-Man legacy can continue far into
+the future while still maintaining the central themes of responsibility and
+protecting others.
+</p>
+
+<p>
+Peter Parker from the Andrew Garfield universe is a version of Spider-Man known
+for his scientific intelligence, fast movement and emotional personality. After
+being bitten by a genetically modified spider, Peter develops enhanced strength,
+agility, reflexes, wall-crawling and Spider-Sense. He creates mechanical
+web-shooters and uses science to improve his equipment. His journey involves
+personal loss, his relationship with Gwen Stacy and the difficult responsibility
+of protecting people while dealing with his own problems. This version presents
+Spider-Man as a hero who is both confident and vulnerable.
+</p>
+
+<p>
+The Spider-Man Trio represents three different live-action interpretations of
+Peter Parker who share the same heroic identity but have different personalities,
+experiences and styles. Each version demonstrates the familiar Spider-Man
+abilities such as enhanced strength, agility, wall-crawling, Spider-Sense and
+web-swinging. Their differences show how the same character can be interpreted
+in different ways depending on the universe and story. Together, the three
+versions represent the larger Spider-Man legacy and demonstrate that different
+people can carry the same responsibility while still remaining unique heroes.
+</p>
+
+<p>
+Venom is a powerful symbiote-based character connected to the Spider-Man mythos.
+The Venom symbiote is a living alien organism that bonds with a human host and
+provides enhanced strength, speed, durability, agility and other abilities.
+Venom is different from traditional Spider-Man because his powers are connected
+to the symbiote and its relationship with the host. The character often explores
+the conflict between aggressive instincts and the desire to make better choices.
+Because of this complicated relationship, Venom can be presented as an enemy,
+antihero or reluctant protector depending on the story.
+</p>
+
+<p>
+Spider-Man and New York City are closely connected because the city is one of
+the most important parts of his identity. Spider-Man uses the city's skyscrapers,
+streets, bridges and rooftops as his playground while protecting ordinary
+citizens. His web-swinging allows him to travel quickly between buildings and
+respond to emergencies. New York also represents the community that Spider-Man
+feels responsible for protecting. The relationship between the hero and the city
+helps make Spider-Man different from heroes who operate mainly in fictional
+locations or distant worlds.
+</p>
+
+<p>
+The Spider-Man legacy represents a larger idea than a single character. Across
+different universes, Spider-Man can be Peter Parker, Miles Morales, Gwen Stacy,
+Miguel O'Hara, Spider-Man Noir or another hero carrying the same symbol. Their
+powers and personalities may be different, but they are connected by courage,
+responsibility and the willingness to protect others. The Spider-Verse shows
+that anyone can become a hero when they choose to stand up for people in need.
+This makes Spider-Man more than a superhero identity; it represents the idea
+that ordinary people can overcome fear, accept responsibility and use their
+abilities to make a positive difference.
+</p>
+<p>
+Peter Parker is the original and most iconic Spider-Man. After being bitten by a
+radioactive spider, Peter gains enhanced strength, agility, reflexes, wall-crawling
+abilities and Spider-Sense. He also develops web-shooters that allow him to swing
+between buildings and capture criminals. Peter is highly intelligent and uses
+science to create his own technology. His character is strongly defined by the
+lesson that great power comes with great responsibility. Even when he faces
+personal loss, difficult relationships and dangerous villains, Peter continues to
+protect innocent people and put others before himself.
+</p>
+
+<p>
+Miles Morales is a younger Spider-Man who becomes one of the most important
+members of the Spider-Verse. Miles receives his powers after being bitten by a
+genetically enhanced spider. Along with abilities similar to Peter Parker's, Miles
+can use camouflage to become nearly invisible and can generate a powerful
+bio-electric attack known as Venom Blast. Miles initially struggles with the
+responsibility of becoming a hero, but gradually develops confidence and creates
+his own identity as Spider-Man. His story focuses on courage, family, friendship,
+identity and learning that he does not have to become exactly like another hero.
+</p>
+
+<p>
+Gwen Stacy, also known as Spider-Gwen or Ghost-Spider in her heroic identity,
+comes from an alternate universe where she becomes the person bitten by a
+radioactive spider. Gwen possesses enhanced strength, agility, reflexes,
+wall-crawling and Spider-Sense. She is also an experienced drummer and a highly
+capable fighter. Her story explores friendship, responsibility, identity and the
+consequences of making difficult choices. Unlike Peter Parker's traditional story,
+Gwen's universe gives her the opportunity to become Spider-Man's equivalent while
+developing her own personality, relationships and heroic path.
+</p>
+
+<p>
+Spider-Man Noir is a darker alternate version of Spider-Man who operates in a
+crime-filled and dangerous world. His character is strongly influenced by noir
+detective stories, giving him a serious personality and a much darker appearance.
+Spider-Man Noir relies on stealth, investigation, physical strength, agility and
+his spider abilities to fight criminals. Instead of operating in the bright,
+modern superhero environment commonly associated with Spider-Man, Noir works
+through shadows and dangerous streets. His version shows how the Spider-Man
+concept can be adapted into a mystery and crime-based setting.
+</p>
+
+<p>
+Spider-Man 2099 is the futuristic Spider-Man identity of Miguel O'Hara. He lives
+in a technologically advanced future and possesses abilities that are different
+from the traditional Peter Parker version. Miguel has enhanced strength,
+agility, reflexes, sharp claws and other biological adaptations. His suit and
+technology further improve his abilities. Spider-Man 2099 combines superhero
+action with futuristic technology, corporate conflicts and social problems.
+Miguel's character demonstrates that the Spider-Man legacy can continue far into
+the future while still maintaining the central themes of responsibility and
+protecting others.
+</p>
+
+<p>
+Peter Parker from the Andrew Garfield universe is a version of Spider-Man known
+for his scientific intelligence, fast movement and emotional personality. After
+being bitten by a genetically modified spider, Peter develops enhanced strength,
+agility, reflexes, wall-crawling and Spider-Sense. He creates mechanical
+web-shooters and uses science to improve his equipment. His journey involves
+personal loss, his relationship with Gwen Stacy and the difficult responsibility
+of protecting people while dealing with his own problems. This version presents
+Spider-Man as a hero who is both confident and vulnerable.
+</p>
+
+<p>
+The Spider-Man Trio represents three different live-action interpretations of
+Peter Parker who share the same heroic identity but have different personalities,
+experiences and styles. Each version demonstrates the familiar Spider-Man
+abilities such as enhanced strength, agility, wall-crawling, Spider-Sense and
+web-swinging. Their differences show how the same character can be interpreted
+in different ways depending on the universe and story. Together, the three
+versions represent the larger Spider-Man legacy and demonstrate that different
+people can carry the same responsibility while still remaining unique heroes.
+</p>
+
+<p>
+Venom is a powerful symbiote-based character connected to the Spider-Man mythos.
+The Venom symbiote is a living alien organism that bonds with a human host and
+provides enhanced strength, speed, durability, agility and other abilities.
+Venom is different from traditional Spider-Man because his powers are connected
+to the symbiote and its relationship with the host. The character often explores
+the conflict between aggressive instincts and the desire to make better choices.
+Because of this complicated relationship, Venom can be presented as an enemy,
+antihero or reluctant protector depending on the story.
+</p>
+
+<p>
+Spider-Man and New York City are closely connected because the city is one of
+the most important parts of his identity. Spider-Man uses the city's skyscrapers,
+streets, bridges and rooftops as his playground while protecting ordinary
+citizens. His web-swinging allows him to travel quickly between buildings and
+respond to emergencies. New York also represents the community that Spider-Man
+feels responsible for protecting. The relationship between the hero and the city
+helps make Spider-Man different from heroes who operate mainly in fictional
+locations or distant worlds.
+</p>
+
+<p>
+The Spider-Man legacy represents a larger idea than a single character. Across
+different universes, Spider-Man can be Peter Parker, Miles Morales, Gwen Stacy,
+Miguel O'Hara, Spider-Man Noir or another hero carrying the same symbol. Their
+powers and personalities may be different, but they are connected by courage,
+responsibility and the willingness to protect others. The Spider-Verse shows
+that anyone can become a hero when they choose to stand up for people in need.
+This makes Spider-Man more than a superhero identity; it represents the idea
+that ordinary people can overcome fear, accept responsibility and use their
+abilities to make a positive difference.
+</p>
+    </div>
+
+    
+<div class="container1">
+
+        <div class="box spider-tile spider-peter" style="grid-area: box-1">
+            <p>Peter Parker / Andrew Garfield</p>
+        </div>
+
+        <div class="box spider-tile spider-gwen" style="grid-area: box-2">
+            <p>Gwen Stacy</p>
+        </div>
+
+        <div class="box spider-tile spider-miles" style="grid-area: box-3">
+            <p>Miles Morales</p>
+        </div>
+
+        <div class="box spider-tile spider-noir" style="grid-area: box-4">
+            <p>Spider-Man Noir</p>
+        </div>
+
+        <div class="box spider-tile spider-ny" style="grid-area: box-5">
+            <p>Spider-Man / New York</p>
+        </div>
+
+        <div class="box spider-tile spider-2099" style="grid-area: box-6">
+            <p>Spider-Man 2099</p>
+        </div>
+
+        <div class="box spider-tile spider-spidy" style="grid-area: box-7">
+            <p>Spider-Man</p>
+        </div>
+
+        <div class="box spider-tile spider-trio" style="grid-area: box-8">
+            <p>Spider-Man Trio</p>
+        </div>
+
+        <div class="box spider-tile spider-venom" style="grid-area: box-9">
+            <p>Venom</p>
+        </div>
+
+    </div>
+
+
+
+    <footer style="margin-top:30px; position:relative; z-index:1;">
+        <center>
+            <p style="background-color:rgba(9,9,9,0.9); color:white; padding:15px; border-radius:10px;">
+                &copy; 2026 dattatreya07@gmail.com . All rights reserved.
+            </p>
+        </center>
+    </footer>
+
+</body>
+</html>
