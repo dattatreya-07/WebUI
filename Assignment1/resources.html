@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="FinLearn Financial Planner">
+
+    <meta name="keywords"
+          content="financial planner, finance form, savings">
+
+    <meta name="author"
+          content="FinLearn">
+
+    <title>FinLearn - Financial Planner</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <h1>
+            Financial Planner
+        </h1>
+
+
+        <!-- Navigation -->
+        <nav>
+
+            <ul class="main-menu">
+
+                <li>
+                    <a href="index.html">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="courses.html">
+                        Courses
+                    </a>
+                </li>
+
+                <li>
+                    <a href="resources.html">
+                        Planner
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Main -->
+    <main>
+
+
+        <!-- Financial Form -->
+        <section class="form-section">
+
+            <h2 class="section-title">
+                Create Your Financial Profile
+            </h2>
+
+
+            <form action="#"
+                  method="post">
+
+
+                <!-- Text Input -->
+                <label for="name">
+                    Full Name
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    autocomplete="name"
+                    required
+                >
+
+
+                <!-- Email Input -->
+                <label for="email">
+                    Email
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                >
+
+
+                <!-- Number Input -->
+                <label for="income">
+                    Monthly Income
+                </label>
+
+                <input
+                    type="number"
+                    id="income"
+                    name="income"
+                    min="0"
+                    step="1000"
+                    placeholder="50000"
+                >
+
+
+                <!-- Date Input -->
+                <label for="date">
+                    Financial Goal Date
+                </label>
+
+                <input
+                    type="date"
+                    id="date"
+                    name="date"
+                >
+
+
+                <!-- Datalist -->
+                <label for="goal">
+                    Financial Goal
+                </label>
+
+                <input
+                    list="financial-goals"
+                    id="goal"
+                    name="goal"
+                    placeholder="Choose or type a goal"
+                    autocomplete="off"
+                >
+
+
+                <datalist id="financial-goals">
+
+                    <option value="Emergency Fund">
+
+                    <option value="Buying a House">
+
+                    <option value="Higher Education">
+
+                    <option value="Retirement">
+
+                    <option value="Starting a Business">
+
+                </datalist>
+
+
+                <!-- Range Input -->
+                <label for="risk">
+                    Investment Risk Preference
+                </label>
+
+                <input
+                    type="range"
+                    id="risk"
+                    name="risk"
+                    min="1"
+                    max="10"
+                    value="5"
+                >
+
+
+                <!-- Select -->
+                <label for="experience">
+                    Financial Experience
+                </label>
+
+                <select
+                    id="experience"
+                    name="experience">
+
+                    <option value="beginner">
+                        Beginner
+                    </option>
+
+                    <option value="intermediate">
+                        Intermediate
+                    </option>
+
+                    <option value="advanced">
+                        Advanced
+                    </option>
+
+                </select>
+
+
+                <!-- Radio Buttons -->
+                <fieldset>
+
+                    <legend>
+                        Preferred Learning Mode
+                    </legend>
+
+                    <label>
+
+                        <input
+                            type="radio"
+                            name="mode"
+                            value="online"
+                        >
+
+                        Online
+
+                    </label>
+
+
+                    <label>
+
+                        <input
+                            type="radio"
+                            name="mode"
+                            value="self"
+                        >
+
+                        Self Learning
+
+                    </label>
+
+                </fieldset>
+
+
+                <!-- Checkbox -->
+                <label class="checkbox-label">
+
+                    <input
+                        type="checkbox"
+                        name="updates"
+                    >
+
+                    Receive financial learning updates
+
+                </label>
+
+
+                <!-- Textarea -->
+                <label for="message">
+
+                    Financial Goal Description
+
+                </label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Describe your financial goal..."
+                ></textarea>
+
+
+                <!-- Submit Button -->
+                <button type="submit">
+
+                    Create Profile
+
+                </button>
+
+
+                <!-- Reset Button -->
+                <button
+                    type="reset"
+                    class="secondary-button">
+
+                    Reset
+
+                </button>
+
+
+            </form>
+
+        </section>
+
+
+        <!-- Resources -->
+        <section class="content-section">
+
+            <h2 class="section-title">
+                Useful Resources
+            </h2>
+
+            <ul class="resource-list">
+
+                <li>
+                    Monthly Budget Planner
+                </li>
+
+                <li>
+                    Saving Checklist
+                </li>
+
+                <li>
+                    Investment Terminology Guide
+                </li>
+
+                <li>
+                    Financial Goal Tracker
+                </li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            &copy; 2026 FinLearn
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
